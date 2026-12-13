@@ -1,1 +1,4 @@
-# use this: loadstring(game:HttpGet("URL_RAW"))()
+# use this: 
+[
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fanswarecommunity-jpg/InstanceCopier./refs/heads/main/Copier.luau"))()
+]
